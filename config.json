@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "clustersync",
+        "uuid": 11608422,
+        "checksum": "0pth8q"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "production"
+    }
+}
